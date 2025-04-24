@@ -1,0 +1,12 @@
+#cabecalho {
+    color: green;
+}
+
+.conteudo {
+    border: 5px solid;
+    color: black;
+}
+
+p {
+    font-family: Arial;
+}
